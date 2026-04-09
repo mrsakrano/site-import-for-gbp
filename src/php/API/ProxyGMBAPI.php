@@ -6,7 +6,7 @@ namespace Koen12344\SiteImportForGbp\API;
 
 class ProxyGMBAPI extends GoogleMyBusiness {
 
-	protected $proxy_api_url = 'https://app.siteimportforgbp.com/passthrough';
+	protected $proxy_api_url = 'https://app.posttogmb.com/passthrough';
 
 
 //	protected function get_fs_authorization_header(){
